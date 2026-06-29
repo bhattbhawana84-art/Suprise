@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Anniversary ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="passwordScreen">
+
+<h1>❤️ Welcome Battery ❤️</h1>
+
+<p>This surprise is only for you 🥹💕</p>
+
+<input type="password" id="password" placeholder="Enter Password">
+
+<button onclick="checkPassword()">
+❤️ Unlock Surprise
+</button>
+
+<p id="wrongPassword"></p>
+
+</div>
+
+<div id="website">
+
+<section class="hero">
+
+<div class="overlay">
+
+<h1>Happy Anniversary ❤️</h1>
+
+<h2>Battery ⚡</h2>
+
+<p>
+Celebrating our beautiful journey together...
+</p>
+
+<a href="#letter" class="btn">
+💖 Start Reading
+</a>
+
+</div>
+
+</section>
+
+<section id="letter">
+
+<h1>💌 A Letter For My Battery</h1>
+
+<div class="glass">
+
+<p>
+
+HELLOOO BATTERYYYY ❤️
+
+<br><br>
+
+Dekhaaa kitna tagda banaya 😌
+
+Main toh hu hi best hahaha 😂
+
+<br><br>
+
+Birthday pe nahi bana paya tha...
+
+Sorryyy 🥹❤️
+
+<br><br>
+
+Aur aaj kal ladai bhi chal rahi hai thodi zyada 😭
+
+So maine socha ye surprise bana du ❤️
+
+<br><br>
+
+Waise bhi

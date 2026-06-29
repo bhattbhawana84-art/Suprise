@@ -1,0 +1,233 @@
+// ===============================
+// PASSWORD
+// ===============================
+
+function checkPassword() {
+
+const password = document.getElementById("password").value;
+
+if(password === "3019"){
+
+document.getElementById("passwordScreen").style.display="none";
+document.getElementById("website").style.display="block";
+
+createHearts();
+updateCounter();
+
+setInterval(updateCounter,1000);
+
+confetti();
+
+}
+
+else{
+
+document.getElementById("wrongPassword").innerHTML =
+"❌ Wrong Password Battery 😤💕";
+
+}
+
+}
+
+
+// ===============================
+// LOVE COUNTER
+// ===============================
+
+function updateCounter(){
+
+const startDate = new Date("July 1, 2025 00:00:00");
+
+const now = new Date();
+
+const difference = now - startDate;
+
+const days = Math.floor(difference/(1000*60*60*24));
+
+const hours = Math.floor((difference%(1000*60*60*24))/(1000*60*60));
+
+const minutes = Math.floor((difference%(1000*60*60))/(1000*60));
+
+const seconds = Math.floor((difference%(1000*60))/1000);
+
+document.getElementById("days").innerHTML=days;
+document.getElementById("hours").innerHTML=hours;
+document.getElementById("minutes").innerHTML=minutes;
+document.getElementById("seconds").innerHTML=seconds;
+
+}
+
+
+// ===============================
+// FLOATING HEARTS
+// ===============================
+
+function createHearts(){
+
+setInterval(()=>{
+
+const heart=document.createElement("span");
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"%";
+
+heart.style.fontSize=(20+Math.random()*30)+"px";
+
+heart.style.position="fixed";
+
+heart.style.bottom="-50px";
+
+heart.style.animation="float 8s linear";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+
+heart.remove();
+
+},8000);
+
+},500);
+
+}
+
+
+// ===============================
+// PLAY SONG
+// ===============================
+
+function playSong(){
+
+window.open(
+"https://www.youtube.com/results?search_query=Piche+Tere+Kunwarr",
+"_blank"
+);
+
+}
+
+
+// ===============================
+// SECRET MESSAGE
+// ===============================
+
+function showSecret(){
+
+document.getElementById("secretMessage").style.display="block";
+
+document.getElementById("secretMessage").scrollIntoView({
+
+behavior:"smooth"
+
+});
+
+}
+
+
+// ===============================
+// CONFETTI
+// ===============================
+
+function confetti(){
+
+for(let i=0;i<120;i++){
+
+const conf=document.createElement("div");
+
+conf.innerHTML="🎉";
+
+conf.style.position="fixed";
+
+conf.style.left=Math.random()*100+"vw";
+
+conf.style.top="-50px";
+
+conf.style.fontSize=(20+Math.random()*20)+"px";
+
+conf.style.transition="5s linear";
+
+document.body.appendChild(conf);
+
+setTimeout(()=>{
+
+conf.style.top="110vh";
+
+},100);
+
+setTimeout(()=>{
+
+conf.remove();
+
+},5500);
+
+}
+
+}
+
+
+// ===============================
+// SURPRISE BUTTON
+// ===============================
+
+function surprise(){
+
+alert(
+"💖 Happy Anniversary Battery! 💖\n\nI LOVEEE YOUUU SOOO MUCHHHHH 😭❤️\n\nMuahhhhhhh 💋💋"
+);
+
+confetti();
+
+}
+
+
+// ===============================
+// IMAGE POPUP
+// ===============================
+
+const images=document.querySelectorAll(".gallery img");
+
+images.forEach((img)=>{
+
+img.addEventListener("click",()=>{
+
+const popup=document.createElement("div");
+
+popup.style.position="fixed";
+
+popup.style.top="0";
+
+popup.style.left="0";
+
+popup.style.width="100%";
+
+popup.style.height="100%";
+
+popup.style.background="rgba(0,0,0,.85)";
+
+popup.style.display="flex";
+
+popup.style.justifyContent="center";
+
+popup.style.alignItems="center";
+
+popup.style.zIndex="9999";
+
+const image=document.createElement("img");
+
+image.src=img.src;
+
+image.style.maxWidth="90%";
+
+image.style.maxHeight="90%";
+
+image.style.borderRadius="20px";
+
+popup.appendChild(image);
+
+popup.onclick=()=>popup.remove();
+
+document.body.appendChild(popup);
+
+});
+
+});
